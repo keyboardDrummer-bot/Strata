@@ -5,8 +5,6 @@
 -/
 module
 
-public import Lean.Expr
-public import Lean.ToExpr
 public import Strata.Languages.Core.SMTEncoder
 
 public section

@@ -6,19 +6,15 @@
 module
 
 public meta import Lean.Elab.Command
-public meta import Strata.DDM.AST
--- `public import` provides object-level access for generated code at call sites.
--- `public meta import` provides meta-level access for #strata_gen elaboration.
-public import      Strata.DDM.BuiltinDialects.Init  -- Generated code uses Init types
-public import      Strata.DDM.HNF  -- Generated ofAst uses ExprF.hnf
-public meta import Strata.DDM.BuiltinDialects.Init
+import Lean.Parser.Command
+
+public meta import Strata.DDM.BuiltinDialects.Init -- shake: keep (needed for public meta command)
 meta import        Strata.DDM.BuiltinDialects.StrataDDL
-public meta import Strata.DDM.Integration.Categories
+public meta import Strata.DDM.Integration.Categories -- shake: keep (needed for public meta command)
 public meta import Strata.DDM.Integration.Lean.Env
-public meta import Strata.DDM.Integration.Lean.GenTrace  -- trace option
-public import      Strata.DDM.Integration.Lean.OfAstM  -- Generated ofAst combinators
-public meta import Strata.DDM.Integration.Lean.OfAstM
-public meta import Strata.DDM.Util.Graph.Tarjan
+import Strata.DDM.Integration.Lean.OfAstM
+public meta import Strata.DDM.Util.Graph.Tarjan -- shake: keep (needed for public meta command)
+import Strata.DDM.Util.Graph.Tarjan
 meta import        Strata.Util.DecideProp
 
 /-!
@@ -1677,6 +1673,7 @@ public def genAstImpl : CommandElab := fun stx =>
     runGenerator stx dialectName catNames (generateCategoryCode cats)
   | _ =>
     throwUnsupportedSyntax
+
 
 end Strata
 end

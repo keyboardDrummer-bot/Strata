@@ -7,6 +7,7 @@ module
 
 import Strata.DDM.Ion
 public import Strata.Languages.Python.PythonDialect
+import Strata.DDM.Util.Ion
 
 public section
 namespace Strata.Python

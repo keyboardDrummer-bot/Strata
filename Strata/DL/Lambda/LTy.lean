@@ -5,8 +5,8 @@
 -/
 module
 
-public import Strata.DL.Util.Map
-public meta import Lean.Elab.Term
+public meta import Lean.Elab.Term.TermElabM
+import Std.Data.DTreeMap.Internal.Operations
 
 /-! ## Formalization of Mono- and Poly- Types in Lambda
 

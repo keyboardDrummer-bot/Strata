@@ -10,6 +10,7 @@ public import Strata.Languages.Laurel.Laurel
 public import Strata.Languages.Python.OverloadTable
 public import Strata.Languages.Python.PythonDialect
 import Strata.Util.DecideProp
+import Std.Tactic.BVDecide.Normalize.BitVec
 
 /-!
 # Python to Laurel Translation

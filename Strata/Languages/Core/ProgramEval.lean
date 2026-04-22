@@ -5,8 +5,10 @@
 -/
 module
 
-public import Strata.Languages.Core.Program
-public import Strata.Languages.Core.ProcedureEval
+public import Strata.Languages.Core.Env
+public import Strata.Util.Statistics
+import Strata.Languages.Core.ProcedureEval
+import Strata.Languages.Core.StatementEval
 
 ---------------------------------------------------------------------
 

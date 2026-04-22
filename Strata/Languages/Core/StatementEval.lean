@@ -5,15 +5,13 @@
 -/
 module
 
-public import Strata.Languages.Core.Statement
 import all Strata.Languages.Core.Statement
-public import Strata.Languages.Core.Program
 public import Strata.Languages.Core.Env
-public import Strata.Languages.Core.CmdEval
 public import Strata.Languages.Core.Statistics
-public import Strata.DL.Lambda.LTyUnify
-public import Strata.DL.Lambda.LExprT
 import all Strata.DL.Imperative.Stmt
+public import Strata.Util.Statistics
+import Strata.DL.Imperative.CmdEval
+import Strata.Languages.Core.CmdEval
 
 ---------------------------------------------------------------------
 

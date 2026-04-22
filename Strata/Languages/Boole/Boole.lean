@@ -5,8 +5,10 @@
 -/
 module
 
-public import Strata.Languages.Boole.Grammar
-meta import Strata.DDM.Integration.Lean
+import Strata.Languages.Boole.Grammar -- shake: keep
+import Strata.DDM.Integration.Lean.Gen
+public import Strata.DDM.HNF
+public import Strata.DDM.Integration.Lean.OfAstM
 
 public section
 

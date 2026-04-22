@@ -5,12 +5,12 @@
 -/
 module
 
-import Lean.Data.Json
-import Strata.DL.Util.Map
 public import Strata.Languages.C_Simp.C_Simp
-public import Strata.Languages.C_Simp.Verify
 public import Strata.Backends.CBMC.Common
-import Strata.Util.Tactics
+public import Strata.DDM.AST
+import Strata.DDM.Integration.Lean.HashCommands -- shake: keep
+import Strata.Languages.C_Simp.DDMTransform.Parse
+import Strata.Languages.C_Simp.DDMTransform.Translate
 
 open Lean
 open Strata.CBMC
